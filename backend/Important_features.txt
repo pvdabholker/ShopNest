@@ -1,0 +1,16 @@
+folder used:
+config - connect database 
+controller -
+middleware -
+model -
+routes -
+utils -
+
+import syntax:
+const name = require("name");
+const name = require ("./folderName/fileName")
+
+export syntax:
+module.export = name
+
+write some dummy data in seed.js file so some of the data got genrate while running it in my db. make it in my backend folder.
