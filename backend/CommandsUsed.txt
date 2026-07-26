@@ -1,0 +1,15 @@
+PS D:\ShopNest> cd backend
+PS D:\ShopNest\backend> npm init
+PS D:\ShopNest\backend> npm install bcryptjs, cloudinary, cors, dotenv, express, jsonwebtoken, mongoose, multer, nodemailer, razorpay 
+
+PS D:\ShopNest\backend> npm i nodemon 
+
+"scripts": {
+    "start":"node index.js",
+    "dev": "nodemon index.js"
+  },
+
+
+important features:
+multer
+
